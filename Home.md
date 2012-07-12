@@ -53,8 +53,9 @@
 
 <p>Root website folder, that is expected to host all the websites is: <b>/var/www/</b></p>
 
-<p>More information / help can be found at the drone wiki: </p>
-<p><b>Wiki:</b> <a href="https://github.com/makesites/drone/wiki">https://github.com/makesites/drone/wiki</a></p>
+## More information / help
+[AWS Server][aws-server]
+
 
 <p>&nbsp;</p>
 
