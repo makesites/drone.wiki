@@ -40,7 +40,7 @@ The nginx server is running on **port 3000** and you'll need to setup the virtua
 Root website folder, that is expected to host all the websites is: **/var/www/**
 
 ## More information / help
-[aws-server][aws-server]
+[[aws-server]]
 
 ### Credits
 
