@@ -1,5 +1,9 @@
-Get it as an Amazon Machine Image (AMI) from here: [https://aws.amazon.com/amis/drone-server](https://aws.amazon.com/amis/drone-server)
+A Drone server was originally setup to become the backbone for the [K&D Interactive](http://kdi.co) network. 
 
-This server is the backbone for the K&D Interactive network. 
+This server blueprint is now released as an public AMI (Amazon Machine Image) on AWS. 
 
-Our server blueprint is released as an public AMI on AWS. Node.js with clustering and proxy redirects setup, ready for multiple apps in a multi-core environment 
+You can get it from here: [https://aws.amazon.com/amis/drone-server](https://aws.amazon.com/amis/drone-server)
+
+## Features
+
+* Node.js with clustering and proxy redirects setup, ready for multiple apps in a multi-core environment 
