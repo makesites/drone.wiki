@@ -1,4 +1,4 @@
-There is a AWS AMI available here: ...
+Get it as an Amazon Machine Image (AMI) from here: [https://aws.amazon.com/amis/drone-server](https://aws.amazon.com/amis/drone-server)
 
 This server is the backbone for the K&D Interactive network. 
 
