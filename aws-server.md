@@ -33,7 +33,7 @@ Upon start up initialise the nginx server and start the drone daemon (that creat
     sudo monit -d 60 -c /etc/monit/drone
 ```
 
-Drone is checked out straight from the repo at **/local/drone/** and it's advisable to pull the latest version straight away. You'll also need to configure the routes based on your websites, available in the **./config/routes.js** sub-folder.
+Drone is checked out from the public repo locally at **/local/drone/** and it's advisable to pull the latest version straight away. You'll also need to configure the routes based on your websites, available in the **./config/routes.js** sub-folder.
 
 The nginx server is running on **port 3000** and you'll need to setup the virtual hosts and configure the websites running on that server to listen to the same port.
 
