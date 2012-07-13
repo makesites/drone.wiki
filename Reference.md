@@ -11,4 +11,5 @@ Useful links to jumpstart your research
 * [Can I run Node.JS with low privileges?](http://stackoverflow.com/questions/8312171/can-i-run-node-js-with-low-privileges)
 
 # Code
-[NodeDeploy](https://github.com/Miserlou/NodeDeploy)
+
+* [NodeDeploy](https://github.com/Miserlou/NodeDeploy)
