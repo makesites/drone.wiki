@@ -1,7 +1,8 @@
+Useful links to jumpstart your research
+
 # Libraries
 
-* Express
-http://expressjs.com/guide.html
+* [Express Guide](http://expressjs.com/guide.html)
 
 # Posts 
 
