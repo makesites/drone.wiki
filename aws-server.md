@@ -59,7 +59,7 @@ sudo monit start drone
 ```
 
 ### More 
-[[Drone-server:-Changelog]]
+[[Drone server: Changelog]]
 
 
 ### Credits
