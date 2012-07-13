@@ -58,14 +58,9 @@ sudo monit start drone
 
 ```
 
-## Changelog 
+### More 
+[[Drone-server:-Changelog]]
 
-* **dev** 
-- Fixing upstart script for drone
-- Better configuration options for monit / drone
-- Adding nginx in the monit list
-
-* **12 July 2012** Initial Release
 
 ### Credits
 
