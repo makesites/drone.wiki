@@ -58,6 +58,15 @@ sudo monit start drone
 
 ```
 
+## Changelog 
+
+* **dev** 
+- Fixing upstart script for drone
+- Better configuration options for monit / drone
+- Adding nginx in the monit list
+
+* **12 July 2012** Initial Release
+
 ### Credits
 
 Created by Makis Tracend ([@tracend](http://github.com/tracend)) (originally) for K&D Interactive ([www.kdi.co](http://kdi.co/))
