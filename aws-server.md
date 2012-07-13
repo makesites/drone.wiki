@@ -39,8 +39,24 @@ The nginx server is running on **port 3000** and you'll need to setup the virtua
 
 Root website folder, that is expected to host all the websites is: **/var/www/**
 
-## More information / help
-...
+### Console
+```
+#upstart commands
+sudo start drone
+sudo status drone
+sudo stop drone
+#the commands above are shortcuts of initctl:
+initctl start drone
+initctl status drone
+#to check if the upstart conf is valid
+initctl check-config
+#to reload upstart configs
+initctl reload-configuration
+#monit command
+sudo monit
+sudo monit start drone
+
+```
 
 ### Credits
 
