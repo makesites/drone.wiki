@@ -5,7 +5,5 @@ http://expressjs.com/guide.html
 
 # Posts 
 
-* Deploying Node.js With Upstart and Monit 
-http://howtonode.org/deploying-node-upstart-monit
-* How to use vhosts alongside node-http-proxy? 
-http://stackoverflow.com/questions/9368794/how-to-use-vhosts-alongside-node-http-proxy/9370080#9370080
+* [Deploying Node.js With Upstart and Monit](http://howtonode.org/deploying-node-upstart-monit)
+* [How to use vhosts alongside node-http-proxy?](http://stackoverflow.com/questions/9368794/how-to-use-vhosts-alongside-node-http-proxy/9370080#9370080)
