@@ -25,7 +25,7 @@ You can get it from here: [https://aws.amazon.com/amis/drone-server](https://aws
 
 ### Usage
 
-Upon start up initialise the nginx server and start the drone deamon (that creates the cluster and proxy): 
+Upon start up initialise the nginx server and start the drone daemon (that creates the cluster and proxy): 
 
 ```
     sudo /etc/init.d/nginx start
