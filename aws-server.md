@@ -30,7 +30,7 @@ Upon start up initialise the nginx server and start the drone daemon (that creat
 ```
     sudo /etc/init.d/nginx start
     sudo start drone
-    sudo monit -d 60-c /etc/monit/drone
+    sudo monit -d 60 -c /etc/monit/drone
 ```
 
 Drone is checked out straight from the repo at **/local/drone/** and it's advisable to pull the latest version straight away. You'll also need to configure the routes based on your websites, available in the **./config/routes.js** sub-folder.
