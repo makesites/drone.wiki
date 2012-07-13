@@ -3,6 +3,7 @@ Useful links to jumpstart your research
 # Libraries
 
 * [Express Guide](http://expressjs.com/guide.html)
+* [http-proxy](https://github.com/nodejitsu/node-http-proxy)
 
 # Posts 
 
