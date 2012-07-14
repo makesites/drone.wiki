@@ -1,8 +1,9 @@
 ## dev
-* Fixing upstart script for drone
-* Better configuration options for monit / drone
-* Adding nginx in the monit list
 * Tested Nginx and Express virtual hosts
+* Fixed upstart script for drone
+* Better configuration options for monit / drone
+* Added nginx in the monit list
+* Added monit in the boot startup
 
 
 ## 12 July 2012 (ami-65183d20)
