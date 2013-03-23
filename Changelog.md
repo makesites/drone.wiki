@@ -1,5 +1,5 @@
 ## Latest updates (no ami)
-* Deprecated proxy port
+* Deprecated proxy/router ports
 * Refactored codebase 
 * Added SSL support
 * Released as NPM module
