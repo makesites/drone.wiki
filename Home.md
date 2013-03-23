@@ -13,4 +13,5 @@ This server blueprint is now released as an public AMI (Amazon Machine Image) on
 ### Credits
 
 Created by Makis Tracend ([@tracend](http://github.com/tracend)) 
-Drone is maintained by [MakeSites.org](http://makesites.org/)
+
+Maintained by [MakeSites.org](http://makesites.org/)
