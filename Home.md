@@ -1,8 +1,8 @@
 Drone lets you run Node.js with clustering and proxy redirects setup, ready for multiple apps in a multi-core environment 
 
-..
+### Table of contents
 
-Released as open source and all contributions are welcomed.... 
+* [Changelog]
 
 ### Server 
 
