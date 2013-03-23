@@ -1,3 +1,8 @@
+## Latest updates (no ami)
+* Refactored codebase 
+* Deprecated proxy port
+* Add SSL support
+
 ## 15 July 2012 (ami-a5eecbe0)
 * Tested Nginx and Express virtual hosts
 * Fixed upstart script for drone
