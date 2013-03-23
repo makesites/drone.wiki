@@ -2,7 +2,10 @@ Drone lets you run Node.js with clustering and proxy redirects setup, ready for 
 
 ### Table of contents
 
-* [Changelog]
+* [[Configuration]]
+* [[AMI server]]
+* [[Changelog]]
+* [[Reference]]
 
 ### Server 
 
