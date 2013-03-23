@@ -1,7 +1,8 @@
 ## Latest updates (no ami)
-* Refactored codebase 
 * Deprecated proxy port
-* Add SSL support
+* Refactored codebase 
+* Added SSL support
+* Released as NPM module
 
 ## 15 July 2012 (ami-a5eecbe0)
 * Tested Nginx and Express virtual hosts
